@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.kova.game",
+      "sha256_cert_fingerprints": [
+        "C4:E0:3E:50:CE:53:DA:04:F0:EA:22:C6:0B:44:1D:90:F4:01:53:A5:C0:E8:61:DF:DF:A2:B4:93:C8:98:09:E5"
+      ]
+    }
+  }
+]
